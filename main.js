@@ -100,9 +100,9 @@ var Music=(function(){
   intro.tabIndex=0;
 })();
 
-// countdown to the event: Monday (Doshanba) 18 Aqrab 1405 = 9 Nov 2026, 1:00 PM Afghanistan time (UTC+4:30)
+// countdown to the event: December 16, 2026, 1:00 PM Afghanistan time (UTC+4:30)
 (function(){
-  var start=new Date('2026-11-09T13:00:00+04:30').getTime(),end=new Date('2026-11-09T16:00:00+04:30').getTime();
+  var start=new Date('2026-12-16T13:00:00+04:30').getTime(),end=new Date('2026-12-16T16:00:00+04:30').getTime();
   var cd=document.getElementById('cd'),note=document.getElementById('cdn');if(!cd||!note)return;
   var els={};[].forEach.call(cd.querySelectorAll('b'),function(b){els[b.dataset.k]=b;});
   var fa='۰۱۲۳۴۵۶۷۸۹';
